@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>dinopodcast</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet"/>
+  <style>
+    /* === BASE === */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #f9f9f7; color: #111; }
+    a { text-decoration: none; color: inherit; }
+
+    /* === NAV === */
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 1.2rem 2rem; border-bottom: 1px solid #e5e5e5;
+    }
+    .logo { font-family: 'Space Mono', monospace; font-size: 1.1rem; }
+    .logo span { color: #2d6a2d; }
+    nav a { font-size: .85rem; color: #666; }
+    nav a:hover { color: #111; }
+
+    /* === HERO === */
+    .hero {
+      max-width: 700px; margin: 0 auto;
+      padding: 6rem 2rem 4rem;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: 'Space Mono', monospace;
+      font-size: clamp(2.8rem, 7vw, 5rem);
+      line-height: 1.1; margin-bottom: 1rem;
+    }
+    .hero h1 span { color: #2d6a2d; }
+    .hero p { color: #666; font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem; }
+    .btn {
+      display: inline-block; background: #111; color: #fff;
+      padding: .75rem 1.8rem; border-radius: 4px; font-size: .9rem; font-weight: 600;
+      transition: opacity .2s;
+    }
+    .btn:hover { opacity: .75; }
+
+    /* === EPISODIOS === */
+    .episodes { max-width: 700px; margin: 0 auto; padding: 4rem 2rem; }
+    .episodes h2 {
+      font-family: 'Space Mono', monospace; font-size: 1rem;
+      text-transform: uppercase; letter-spacing: 2px; color: #999;
+      margin-bottom: 2rem;
+    }
+
+    /* Tarjeta de episodio */
+    .ep {
+      display: flex; gap: 1.2rem; align-items: center;
+      padding: 1.2rem 0; border-bottom: 1px solid #e5e5e5;
+    }
+    .play {
+      min-width: 42px; height: 42px; border-radius: 50%;
+      background: #111; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .play:hover { background: #2d6a2d; }
+    .play svg { width: 16px; fill: #fff; margin-left: 3px; }
+    .ep-title { font-weight: 600; margin-bottom: .3rem; }
+    .ep-desc  { font-size: .85rem; color: #888; line-height: 1.5; }
+    .ep-dur   { font-size: .75rem; color: #bbb; margin-top: .4rem; }
+
+    /* === SOBRE NOSOTROS === */
+    .about {
+      background: #111; color: #f9f9f7;
+      padding: 5rem 2rem; text-align: center;
+    }
+    .about-inner { max-width: 600px; margin: 0 auto; }
+    .about .dino  { font-size: 3.5rem; margin-bottom: 1.5rem; }
+    .about h2 {
+      font-family: 'Space Mono', monospace;
+      font-size: clamp(1.5rem, 4vw, 2.2rem); margin-bottom: 1rem;
+    }
+    .about h2 span { color: #6dbe6d; }
+    .about p { color: #aaa; line-height: 1.75; }
+
+    /* === FOOTER === */
+    footer {
+      text-align: center; padding: 2rem;
+      font-size: .8rem; color: #bbb; border-top: 1px solid #e5e5e5;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">🦖 <span>dino</span>podcast</div>
+    <a href="#episodios">Episodios</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>🦕<br><span>dino</span>podcast</h1>
+    <p>Conversaciones sin filtro, ciencia loca y mucha energía jurásica.<br>Un nuevo episodio cada semana.</p>
+    <a href="#episodios" class="btn">Escuchar ahora</a>
+  </section>
+
+  <!-- EPISODIOS -->
+  <section class="episodes" id="episodios">
+    <h2>Episodios recientes</h2>
+
+    <div class="ep">
+      <div class="ep-num">#006</div>
+      <div>
+        <div class="ep-title">Jurassic Park 30 años después</div>
+        <div class="ep-desc">Análisis con spoilers de la saga más icónica del cine de dinosaurios.</div>
+        <div class="ep-dur">70 min · 19 feb 2025</div>
+      </div>
+    </div>
+
+    <div class="ep">
+      <div class="ep-num">#005</div>
+      <div>
+        <div class="ep-title">Dinosaurios y sostenibilidad</div>
+        <div class="ep-desc">Cambio climático con humor. Aprendemos de los errores del pasado geológico.</div>
+        <div class="ep-dur">44 min · 12 feb 2025</div>
+      </div>
+    </div>
+
+    <div class="ep">
+      <div class="ep-num">#004</div>
+      <div>
+        <div class="ep-title">Videojuegos & dinosaurios = amor</div>
+        <div class="ep-desc">De Dino Run a Ark Survival: todos los juegos donde los dinos mandan.</div>
+        <div class="ep-dur">55 min · 5 feb 2025</div>
+      </div>
+    </div>
+
+    <div class="ep">
+      <div class="ep-num">#003</div>
+      <div>
+        <div class="ep-title">Ciencia para mentes prehistóricas</div>
+        <div class="ep-desc">Los descubrimientos científicos más locos del año sin tecnicismos.</div>
+        <div class="ep-dur">61 min · 29 ene 2025</div>
+      </div>
+    </div>
+
+    <div class="ep">
+      <div class="ep-num">#002</div>
+      <div>
+        <div class="ep-title">La gran extinción de las ideas malas</div>
+        <div class="ep-desc">El asteroide del Cretácico y cómo aplicarlo a tu vida cotidiana.</div>
+        <div class="ep-dur">48 min · 22 ene 2025</div>
+      </div>
+    </div>
+
+    <div class="ep">
+      <div class="ep-num">#001</div>
+      <div>
+        <div class="ep-title">El primer episodio</div>
+        <div class="ep-desc">Cómo nació dinopodcast y qué esperar de cada semana.</div>
+        <div class="ep-dur">52 min · 15 ene 2025</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SOBRE NOSOTROS -->
+  <section class="about">
+    <div class="about-inner">
+      <div class="dino">🦖</div>
+      <h2>Sobre <span>dinopodcast</span></h2>
+      <p>Somos un podcast de conversaciones auténticas. Cada semana hablamos de ciencia, cultura y tecnología sin guion ni corbata. La energía de los dinosaurios en cada episodio.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>© 2025 dinopodcast — Hecho con 🦕</footer>
+
+</body>
+</html>
